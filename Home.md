@@ -29,6 +29,6 @@
 
 ## Полезные ссылки:
 
-[Figma](https://www.figma.com/file/L77pnjboveTlipWaEH9nYs/Интернет-магазин-офисной-мебели?type=design&node-id=171-2065&t=29EOTqUar67LTFjs-0)
-[Excel файл](https://docs.google.com/spreadsheets/d/11h8o8wvUt90Jz7mHPFbkv87Ta08mszVaYwwsBg8GzBk/edit#gid=425905321)
-[Miro](https://miro.com/app/board/uXjVMFsPdq0=/) Пароль: 12341234
+* [Figma](https://www.figma.com/file/L77pnjboveTlipWaEH9nYs/Интернет-магазин-офисной-мебели?type=design&node-id=171-2065&t=29EOTqUar67LTFjs-0)
+* [Excel файл](https://docs.google.com/spreadsheets/d/11h8o8wvUt90Jz7mHPFbkv87Ta08mszVaYwwsBg8GzBk/edit#gid=425905321)
+* [Miro](https://miro.com/app/board/uXjVMFsPdq0=/) Пароль: 12341234

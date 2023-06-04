@@ -28,3 +28,5 @@
 - [ ]
 
 ## Полезные ссылки:
+
+https://www.figma.com/file/L77pnjboveTlipWaEH9nYs/Интернет-магазин-офисной-мебели?type=design&node-id=171-2065&t=29EOTqUar67LTFjs-0
